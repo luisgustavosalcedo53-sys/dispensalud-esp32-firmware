@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-02",
+  "firmware": "2.1.3-luis-access-test",
+  "source_unchanged": true,
+  "scope": "Solo seis fuentes y documentación. Sin credenciales reales, datos, volcados ni compilaciones. Revisión de contenido y patrones de secretos realizada antes de publicar.",
+  "sha256": {
+    "DispenSaludConectado.ino": "37e34ce16fa027d78b3ff7ea6db97734a373759751e4ae12d2b42122e38c833d",
+    "HardwareLog.h": "9309700614b16f6bf33036d5f7dee036de2696dc90b3871ebd2bc67b3e99701e",
+    "RemoteControl.h": "1b1098592c74482c2e8589a3ce773f8de654e26b9e256eb15bc25e82a27a2c04",
+    "ServerCA.h": "9b26c2908d91c8b66d026b8a58c1f7bbe5888388c399170f5ba7456b423f3fcc",
+    "StableInput.h": "1a23e75abaf62a074ca848bdda657f76a34c5e2a748bb2dfcd945d5184b79763",
+    "Storage.h": "607f7148d04ee1a50b634d179bc98f879f590928e3bad0ae40780c6e2f408ea2"
+  }
+}

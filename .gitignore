@@ -1,0 +1,19 @@
+# Compilación y datos locales
+build/
+**/build/
+*.bin
+*.elf
+*.map
+*.hex
+*.log
+.env
+.env.*
+!.env.example
+secrets*
+credentials*
+config.local.*
+data/
+.vscode/
+.idea/
+__pycache__/
+.DS_Store
